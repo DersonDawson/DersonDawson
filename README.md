@@ -1,54 +1,45 @@
-<div align="center">
-  <h1> Hi 👋, I'm Anderson!</h1>
-  <h1>A passionate Data professional from Brazil!</h1>
-  <p align="left"><a href="https://www.instagram.com/paidoclarkedaclara/"><img src="https://lh3.googleusercontent.com/a/ALm5wu3B46orHJd0PQ5ocFwzq5o2xExFbBNM7fjFfytk=s455-p-no" target="_blank" alt="insta" width="100" height="100" style="border-radius:50px;"></a></p>
-</div>
+# Anderson Machado Morais
 
----
+**Analista de Dados** · Brasília, DF
 
-🔭 I’m currently working at CNBB, focusing on **data-driven solutions**.
+> Data Analyst in Brasília, Brazil. I work end to end on data platforms: collection and integration (web scraping, ETL, REST APIs), PostgreSQL modelling, requirements and business rules, Grafana indicators, and data documentation.
 
-🌱 I’m currently learning **Advanced SQL, Python for Data Analysis, and Data Visualization tools**.
+Sou Analista de Dados na Edições CNBB e referência técnica de dados do **CDIC-BR**, o Centro de Dados da Igreja Católica no Brasil: a plataforma da CNBB que reúne em uma base única as informações de dioceses, bispos, clero e instituições de todo o país. O projeto foi aprovado pelos bispos do Brasil em abril de 2026 e lançado ao público em novembro de 2026.
 
-💬 Ask me about **Data Analysis, SQL, Python, and Data Engineering concepts**.
+Atuo de ponta a ponta:
 
-⚡ Fun fact: I love my Autistic Son 🧩 and my lovely daughter 🧡
+- **Coleta e integração:** web scraping, ETL, importadores e API REST.
+- **Banco de dados:** PostgreSQL, modelagem, schema, índices e consultas.
+- **Negócio:** levantamento de requisitos, regras de negócio, critérios de aceite e homologação.
+- **Indicadores:** Grafana, Power BI e painéis em código.
+- **Governança:** qualidade de dados, dicionário, catálogo de consultas e LGPD.
 
-📫 How to reach me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/anderson-machado-morais/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="DersonDawson" height="30" width="40" /></a>
-  <a href="mailto:andersonsmurf@gmail.com"><img src="https://logosmarcas.net/wp-content/uploads/2020/11/Gmail-Logo.png" target="_blank" alt="gmail" width="40" height="25"></a>
-  <a href="https://www.instagram.com/anderson.machado.morais/" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="insta" width="30" height="30"></a>
-</p>
+## Projetos em destaque
 
----
+Os repositórios abaixo são **estudos de caso**: cada um reconstrói, com código reescrito e dados fictícios, uma solução que desenhei no trabalho. Nenhum contém código ou dado proprietário.
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=DersonDawson&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DersonDawson&layout=compact&langs_count=7&theme=radical"/>
-</div>
+| Projeto | O que mostra | Tecnologias |
+|---|---|---|
+| [raspagem-sites-institucionais](https://github.com/DersonDawson/raspagem-sites-institucionais) | Pipeline que transforma sites de formatos diferentes em lotes padronizados e conferidos, com limite de requisições, cache e relatório de verificação. | Node.js |
+| [importador-fotos-em-lote](https://github.com/DersonDawson/importador-fotos-em-lote) | Ferramenta sem dependências que envia milhares de fotos por API, com conferência visual, retomada de lote interrompido e comprovante. | Python |
+| [mapas-territoriais-svg](https://github.com/DersonDawson/mapas-territoriais-svg) | Geração de mapas vetoriais interativos a partir da malha municipal do IBGE, agrupando municípios por território. | Python, GeoPandas |
+| [catalogo-consultas-sql](https://github.com/DersonDawson/catalogo-consultas-sql) | Padrão de documentação de consultas, auditoria cadastral parametrizada e dashboard Grafana versionado. | SQL, PostgreSQL, Grafana |
+| [painel-indicadores-postgres](https://github.com/DersonDawson/painel-indicadores-postgres) | Painel de indicadores em código, com consultas somente leitura sobre PostgreSQL e página única sem etapa de build. | Node.js, PostgreSQL |
 
----
+## Formação e certificações
 
-<div align="center">
-  <h3 align="center">Languages and Tools for Data:</h3>
-  <p align="center">
-    <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-    <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-    <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original-wordmark.svg" alt="pandas" width="40" height="40"/> </a>
-    <a href="https://numpy.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original-wordmark.svg" alt="numpy" width="40" height="40"/> </a>
-    <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original-wordmark.svg" alt="matplotlib" width="40" height="40"/> </a>
-    <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/seaborn_logo.svg" alt="seaborn" width="40" height="40"/> </a>
-    <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="r" width="40" height="40"/> </a>
-    <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
-    <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a>
-    <a href="https://azure.microsoft.com/en-us/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original-wordmark.svg" alt="azure" width="40" height="40"/> </a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-    <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-    <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-  </p>
-</div>
+- Pós-graduação em Ciência de Dados para Políticas Públicas e Transformação Social (2026)
+- Pós-graduação em Cybersecurity (2026)
+- Tecnólogo em Análise e Desenvolvimento de Sistemas (2024)
+- Oracle Cloud Infrastructure Certified AI Foundations Associate (2026)
+- IBM Data Science Professional Certificate
 
----
+## Sobre os repositórios antigos
 
+Os repositórios arquivados são exercícios de cursos de 2021 e 2022, do início da minha formação. Ficam aqui como registro do caminho.
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/anderson-machado-morais](https://www.linkedin.com/in/anderson-machado-morais/)
+- E-mail: andersonsmurf@gmail.com
+- Instagram: [@anderson.machado.morais](https://www.instagram.com/anderson.machado.morais/)
