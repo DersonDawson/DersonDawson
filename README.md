@@ -25,6 +25,7 @@ Os repositórios abaixo são **estudos de caso**: cada um reconstrói, com códi
 | [mapas-territoriais-svg](https://github.com/DersonDawson/mapas-territoriais-svg) | Geração de mapas vetoriais interativos a partir da malha municipal do IBGE, agrupando municípios por território. | Python, GeoPandas |
 | [catalogo-consultas-sql](https://github.com/DersonDawson/catalogo-consultas-sql) | Padrão de documentação de consultas, auditoria cadastral parametrizada e dashboard Grafana versionado. | SQL, PostgreSQL, Grafana |
 | [painel-indicadores-postgres](https://github.com/DersonDawson/painel-indicadores-postgres) | Painel de indicadores em código, com consultas somente leitura sobre PostgreSQL e página única sem etapa de build. | Node.js, PostgreSQL |
+| [publicacao-por-templates-docx](https://github.com/DersonDawson/publicacao-por-templates-docx) | Geração de um anuário institucional em Word a partir de dados: dicionário de chaves, templates com laços e condições, regras de ordenação e validação antes de gerar. | Node.js, docxtemplater |
 
 ## Formação e certificações
 
